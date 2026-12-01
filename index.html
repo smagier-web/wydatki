@@ -11,18 +11,13 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" href="icon-192.png">
-<meta name="theme-color" content="#EEEAFB" id="themeColor">
+<meta name="theme-color" content="#F4F4F6" id="themeColor">
 <title>Domowe Wydatki</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#EEEAFB;--card:#FFFFFF;--ink:#1B1530;--muted:#6E6787;--line:#E6E1F5;--soft:#F4F1FC;--input:#F7F5FD;--acc:#7448E8;--acc-2:#9A6BFF;--acc-d:#5A30C8;--link:#6B3FE0;--on-acc:#FFFFFF;--strong:#2A1F4D;--acc-soft:#EFE9FF;--acc-line:#D6C9FF;--hero-lbl:#E9E1FF;--warn:#D9622B;--warn-bg:#FFF1E8;--warn-line:#FFD5BE;--warn-ink:#B44A17;--ok:#2F8F4E;--neg:#D6334F;--danger-bg:#FFEDF0;--danger-line:#FBC9D2;--bar:#DCD5F3;--teal:#7448E8;--shadow:rgba(60,30,140,.10);color-scheme:light}
-[data-theme="dark"]{--bg:#110C1F;--card:#1B1530;--ink:#F3F0FF;--muted:#A79FC4;--line:#2C2448;--soft:#231B3C;--input:#160F28;--acc:#8E66FF;--acc-2:#A98AFF;--acc-d:#C7B4FF;--link:#BBA4FF;--on-acc:#FFFFFF;--strong:#231B3C;--acc-soft:#2A2050;--acc-line:#4A3A86;--hero-lbl:#E9E1FF;--warn:#FF9A62;--warn-bg:#2E1A12;--warn-line:#6B3418;--warn-ink:#FFB58C;--ok:#5FD08A;--neg:#FF7A90;--danger-bg:#2E1219;--danger-line:#6B1F2E;--bar:#3A3060;--teal:#8E66FF;--shadow:rgba(0,0,0,.45);color-scheme:dark}
+:root{--bg:#F4F4F6;--card:#FFFFFF;--ink:#16161A;--muted:#6B6B74;--line:#E7E7EB;--soft:#F4F4F6;--input:#F8F8FA;--acc:#1F1F24;--acc-2:#4A4A52;--acc-d:#000000;--link:#1F1F24;--on-acc:#FFFFFF;--strong:#1F1F24;--acc-soft:#EFEFF2;--acc-line:#D5D5DB;--hero-lbl:#D8D8DE;--warn:#D9622B;--warn-bg:#FFF1E8;--warn-line:#FFD5BE;--warn-ink:#B44A17;--ok:#2F8F4E;--neg:#D6334F;--danger-bg:#FFEDF0;--danger-line:#FBC9D2;--bar:#E2E2E7;--teal:#1F1F24;--shadow:rgba(20,20,30,.08);color-scheme:light}
 [data-theme="pink"]{--bg:#FBEAF3;--card:#FFFFFF;--ink:#2A0F1F;--muted:#86566F;--line:#F6D8E7;--soft:#FDF1F7;--input:#FFF7FB;--acc:#D63384;--acc-2:#F06BAA;--acc-d:#A61E63;--link:#C2276F;--on-acc:#FFFFFF;--strong:#4A1430;--acc-soft:#FDE5F1;--acc-line:#F6B6D4;--hero-lbl:#FFE3F0;--warn:#D9622B;--warn-bg:#FFF1E8;--warn-line:#FFD5BE;--warn-ink:#B44A17;--ok:#2F8F4E;--neg:#C81E4A;--danger-bg:#FFEDF0;--danger-line:#FBC9D2;--bar:#F4C6DC;--teal:#D63384;--shadow:rgba(140,30,80,.12);color-scheme:light}
-[data-theme="blue"]{--bg:#E8EFFB;--card:#FFFFFF;--ink:#0F1B33;--muted:#5B6B86;--line:#DCE5F4;--soft:#F1F5FC;--input:#F6F9FE;--acc:#2F6BEB;--acc-2:#5B93FF;--acc-d:#1F4FC0;--link:#2459D6;--on-acc:#FFFFFF;--strong:#1A2A4D;--acc-soft:#E6EEFF;--acc-line:#C2D5FF;--hero-lbl:#E3ECFF;--warn:#D9622B;--warn-bg:#FFF1E8;--warn-line:#FFD5BE;--warn-ink:#B44A17;--ok:#2F8F4E;--neg:#D6334F;--danger-bg:#FFEDF0;--danger-line:#FBC9D2;--bar:#D3DFF5;--teal:#2F6BEB;--shadow:rgba(20,50,120,.10);color-scheme:light}
-[data-theme="blue-dark"]{--bg:#0A1120;--card:#131C30;--ink:#EEF3FF;--muted:#98A6C2;--line:#22304C;--soft:#1A2540;--input:#0E1628;--acc:#3F7BFA;--acc-2:#6E9FFF;--acc-d:#2456CF;--link:#9DBDFF;--on-acc:#FFFFFF;--strong:#1A2540;--acc-soft:#182A52;--acc-line:#34508A;--hero-lbl:#E3ECFF;--warn:#FF9A62;--warn-bg:#2E1A12;--warn-line:#6B3418;--warn-ink:#FFB58C;--ok:#5FD08A;--neg:#FF7A90;--danger-bg:#2E1219;--danger-line:#6B1F2E;--bar:#2C3B5E;--teal:#3F7BFA;--shadow:rgba(0,0,0,.45);color-scheme:dark}
-[data-theme="lime"]{--bg:#F0F4E2;--card:#FFFFFF;--ink:#1A2210;--muted:#626D4F;--line:#E1E8CC;--soft:#F5F8EA;--input:#F9FBF1;--acc:#B4E22A;--acc-2:#D6F65E;--acc-d:#8DB816;--link:#4A7300;--on-acc:#1A2600;--strong:#2A3510;--acc-soft:#EEF7D2;--acc-line:#CFE88A;--hero-lbl:#34460A;--warn:#D9622B;--warn-bg:#FFF1E8;--warn-line:#FFD5BE;--warn-ink:#B44A17;--ok:#2F8F4E;--neg:#D6334F;--danger-bg:#FFEDF0;--danger-line:#FBC9D2;--bar:#DCE6BE;--teal:#4A7300;--shadow:rgba(60,80,10,.12);color-scheme:light}
-[data-theme="lime-dark"]{--bg:#0D1109;--card:#161C10;--ink:#F1F7E6;--muted:#A3AE8F;--line:#27311A;--soft:#1D2514;--input:#11160B;--acc:#C3F03C;--acc-2:#DBFF6E;--acc-d:#9CC81E;--link:#CBF25A;--on-acc:#172000;--strong:#1D2514;--acc-soft:#25321A;--acc-line:#4A6420;--hero-lbl:#2E3E05;--warn:#FF9A62;--warn-bg:#2E1A12;--warn-line:#6B3418;--warn-ink:#FFB58C;--ok:#5FD08A;--neg:#FF7A90;--danger-bg:#2E1219;--danger-line:#6B1F2E;--bar:#34421F;--teal:#C3F03C;--shadow:rgba(0,0,0,.45);color-scheme:dark}
 html,body{transition:background-color .25s}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Onest,system-ui,-apple-system,sans-serif;font-size:15px;-webkit-font-smoothing:antialiased}
@@ -253,13 +248,8 @@ const BILL_SOURCE = 'Opłata stała';
 
 /* ================= Motywy ================= */
 const THEMES = [
-  { id: 'light', fam: 'Fiolet', name: 'Jasny', bg: '#EEEAFB', card: '#FFFFFF', acc: '#7448E8' },
-  { id: 'dark', fam: 'Fiolet', name: 'Ciemny', bg: '#110C1F', card: '#1B1530', acc: '#8E66FF' },
-  { id: 'blue', fam: 'Niebieski', name: 'Jasny', bg: '#E8EFFB', card: '#FFFFFF', acc: '#2F6BEB' },
-  { id: 'blue-dark', fam: 'Niebieski', name: 'Ciemny', bg: '#0A1120', card: '#131C30', acc: '#3F7BFA' },
-  { id: 'lime', fam: 'Limonka', name: 'Jasny', bg: '#F0F4E2', card: '#FFFFFF', acc: '#B4E22A' },
-  { id: 'lime-dark', fam: 'Limonka', name: 'Ciemny', bg: '#0D1109', card: '#161C10', acc: '#C3F03C' },
-  { id: 'pink', fam: 'Róż', name: 'Jasny', bg: '#FBEAF3', card: '#FFFFFF', acc: '#D63384' }
+  { id: 'light', name: 'Biały', bg: '#F4F4F6', card: '#FFFFFF', acc: '#1F1F24' },
+  { id: 'pink', name: 'Różowy', bg: '#FBEAF3', card: '#FFFFFF', acc: '#D63384' }
 ];
 let theme = 'light';
 try { theme = localStorage.getItem('dw_theme') || 'light'; } catch (e) { }
@@ -279,12 +269,9 @@ function setTheme(t) {
   api('setTheme', t).catch(() => { });
 }
 function themePicker() {
-  const fams = []; THEMES.forEach(t => { if (fams.indexOf(t.fam) < 0) fams.push(t.fam); });
-  const opt = t => `<button type="button" class="theme-opt" data-t="${t.id}" aria-pressed="${t.id === theme}" aria-label="${t.fam} ${t.name.toLowerCase()}" onclick="setTheme('${t.id}')" style="flex:1;border:1px solid var(--line);border-radius:14px;padding:6px;background:${t.bg};display:flex;align-items:center;gap:8px;outline:${t.id === theme ? '3px solid var(--acc)' : 'none'};outline-offset:1px">
-      <span style="width:26px;height:26px;border-radius:8px;background:${t.acc};flex:0 0 auto"></span>
-      <span style="height:8px;flex:1;border-radius:4px;background:${t.card}"></span></button>`;
-  return `<div class="stack" style="gap:8px">${fams.map(f => `<div class="row" style="gap:8px"><b style="width:82px;font-size:13px;font-weight:500">${f}</b>${THEMES.filter(t => t.fam === f).map(opt).join('')}${THEMES.filter(t => t.fam === f).length < 2 ? '<span style="flex:1"></span>' : ''}</div>`).join('')}
-    <div class="row" style="gap:8px;font-size:11px;color:var(--muted)"><span style="width:82px"></span><span style="flex:1;text-align:center">jasny</span><span style="flex:1;text-align:center">ciemny</span></div></div>`;
+  return `<div class="grid2">${THEMES.map(t => `<button type="button" class="theme-opt" data-t="${t.id}" aria-pressed="${t.id === theme}" onclick="setTheme('${t.id}')" style="border:1px solid var(--line);border-radius:16px;padding:8px;background:${t.bg};display:flex;flex-direction:column;gap:8px;outline:${t.id === theme ? '3px solid var(--acc)' : 'none'};outline-offset:1px">
+    <span style="display:flex;gap:6px;align-items:center"><span style="width:28px;height:28px;border-radius:9px;background:${t.acc}"></span><span style="height:8px;flex:1;border-radius:4px;background:${t.card}"></span></span>
+    <b style="font-size:13px;font-weight:600;color:#16161A">${t.name}</b></button>`).join('')}</div>`;
 }
 function themeSheet() { openSheet(sheetHead('Motyw aplikacji') + `<div class="stack">${themePicker()}<p class="small muted" style="margin:0">Motyw zapamiętuje się osobno dla każdego z Was, na Waszych kontach Google.</p></div>`); }
 
@@ -360,7 +347,7 @@ function errMsg(e) { return (e && (e.message || e)) + ''; }
 async function act(fn) {
   const args = Array.prototype.slice.call(arguments, 1);
   busy(true);
-  try { D = await api.apply(null, [fn].concat(args)); render(); return true; }
+  try { D = await api.apply(null, [fn].concat(args)); lastLoad = Date.now(); render(); return true; }
   catch (e) { toast(errMsg(e)); return false; }
   finally { busy(false); }
 }
@@ -387,6 +374,7 @@ const ICONS = {
   chart: '<path d="M4 20h16M7 16v-5M12 16V7M17 16v-8"/>',
   gear: '<path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/>',
   check: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
+  refresh: '<path d="M20 11a8 8 0 0 0-14.6-4.5L4 8M4 4v4h4M4 13a8 8 0 0 0 14.6 4.5L20 16M20 20v-4h-4"/>',
   search: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',
   alert: '<path d="M12 4 2.8 19.5h18.4z"/><path d="M12 10v4.5M12 17.2h.01"/>',
   up: '<path d="M12 19V5M6 11l6-6 6 6"/>',
@@ -419,13 +407,13 @@ function vHome() {
   const unpaid = activeBills().filter(b => !billPaid(b, m));
   const byCat = {}; varEx.forEach(e => byCat[e.category] = (byCat[e.category] || 0) + e.amount);
   const cats = Object.keys(byCat).sort((a, b) => byCat[b] - byCat[a]).slice(0, 6);
-  const recent = D.expenses.slice().sort((a, b) => b.date.localeCompare(a.date) || b.added - a.added).slice(0, 5);
+  const recent = D.expenses.slice().sort((a, b) => (b.added || 0) - (a.added || 0) || b.date.localeCompare(a.date)).slice(0, 5);
   const goals = (D.goals || []).filter(g => g.active);
   const avatars = D.members.map((n, i) => `<span class="av" style="background:${MEMBER_COLORS[i % 4]};${i ? 'margin-left:-10px' : ''}" title="${esc(n)}">${esc(initials(n))}</span>`).join('');
   const live = IS_GAS || IS_API;
   return `<div class="stack" style="gap:16px">
     <div class="between"><div><div class="eyebrow">${monthName(m)}</div><h1>Nasz dom</h1></div>
-      <div class="row" style="gap:10px"><button class="x" style="background:var(--card);border:1px solid var(--line)" aria-label="Ustawienia" onclick="settingsSheet()">${svg('gear', 19, 1.8)}</button><div class="row" style="gap:0">${avatars}</div></div></div>
+      <div class="row" style="gap:8px"><button class="x" style="background:var(--card);border:1px solid var(--line)" aria-label="Odśwież dane" onclick="refreshData(true)">${svg('refresh', 18, 1.9)}</button><button class="x" style="background:var(--card);border:1px solid var(--line)" aria-label="Ustawienia" onclick="settingsSheet()">${svg('gear', 19, 1.8)}</button><div class="row" style="gap:0">${avatars}</div></div></div>
     <section class="hero" aria-label="Podsumowanie miesiąca">
       <div class="between" style="align-items:flex-start"><span class="lbl">Wydaliśmy w tym<br>miesiącu</span>${live ? `<span class="chip-in">${svg('check', 12, 2.4)}Arkusz</span>` : ''}</div>
       <span class="big">${money(spent)}</span>
@@ -934,7 +922,7 @@ async function runScan() {
   } catch (e) { scanFailSheet(e); }
 }
 function setScanState(r) {
-  scanState = { store: r.store || '', date: r.date || today(), total: r.total || 0, receipt: r.receiptUrl || '', fileId: r.fileId || '', engine: r.engine, model: r.model || '', timing: r.timing || null, raw: r.raw || '', aiError: r.aiError || '', voucher: r.voucher || 0, who: (scanState && scanState.who) || D.me,
+  scanState = { saveId: Date.now().toString(36) + Math.random().toString(36).slice(2, 8), dateRead: r.dateRead || '', store: r.store || '', date: r.date || today(), total: r.total || 0, receipt: r.receiptUrl || '', fileId: r.fileId || '', engine: r.engine, model: r.model || '', timing: r.timing || null, raw: r.raw || '', aiError: r.aiError || '', voucher: r.voucher || 0, who: (scanState && scanState.who) || D.me,
     items: (r.items || []).map(it => ({ name: it.name, price: it.price, category: it.category, orig: it.category })) };
   if (!scanState.items.length) scanState.items.push({ name: '', price: 0, category: (D.categories[0] || {}).name, orig: '' });
 }
@@ -988,7 +976,9 @@ function reviewSheet() {
   const byCat = {}; s.items.forEach(it => byCat[it.category] = (byCat[it.category] || 0) + num(it.price));
   openSheet(sheetHead(`Rozpoznano ${s.items.length} ${s.items.length === 1 ? 'produkt' : s.items.length < 5 ? 'produkty' : 'produktów'}`) + `<div class="stack">
     <div class="grid2"><div class="field"><label for="rStore">Sklep</label><input id="rStore" class="in" value="${esc(s.store)}" oninput="scanState.store=this.value"></div>
-      <div class="field"><label for="rDate">Data</label><input id="rDate" type="date" class="in" value="${esc(s.date)}" oninput="scanState.date=this.value"></div></div>
+      <div class="field"><label for="rDate">Data</label><input id="rDate" type="date" class="in" value="${esc(s.date)}" onchange="scanState.date=this.value||today();scanState.dateRead='';reviewSheet()"></div></div>
+    ${s.dateRead ? `<div class="alert">Data odczytana z paragonu (<b>${esc(s.dateRead)}</b>) wyglądała na błędną, więc ustawiłem dzisiejszą. Popraw ją wyżej, jeśli paragon jest starszy.</div>` : ''}
+    ${s.date.slice(0, 7) !== curMonth() ? `<div class="alert">Paragon ma datę z innego miesiąca (<b>${esc(s.date)}</b>), więc nie wliczy się do wydatków bieżącego miesiąca.</div>` : ''}
     <div class="card" style="background:var(--soft)"><div class="between"><span class="muted small">Suma pozycji</span><b class="num" style="font-size:24px">${zl(total)}</b></div>
       <div style="display:flex;height:8px;border-radius:4px;overflow:hidden;gap:2px;margin-top:10px">${Object.keys(byCat).map(c => `<div style="flex:${Math.max(0, byCat[c])};background:${catColors(c)[1]}"></div>`).join('')}</div>
       <div class="small muted" style="margin-top:8px">${Object.keys(byCat).map(c => esc(c) + ' ' + zl(byCat[c])).join(' · ')}</div></div>
@@ -1010,12 +1000,42 @@ function reviewSheet() {
     <button class="btn pri" style="height:56px" onclick="saveScan()">Zapisz ${s.items.length} pozycji · ${zl(total)}</button></div>`);
 }
 function saveScan() {
-  const s = scanState; s.who = segVal('rWho');
+  const s = scanState; const w = document.getElementById('rWho'); if (w) s.who = segVal('rWho');
   const items = s.items.filter(it => it.name.trim() && num(it.price) !== 0).map(it => ({ name: it.name.trim(), price: num(it.price), category: it.category, learn: !!it.orig && it.category !== it.orig }));
   if (!items.length) return toast('Brak pozycji do zapisania');
-  closeSheet();
-  act('addExpenses', items, { date: s.date, store: s.store.trim(), who: s.who, receipt: s.receipt }).then(ok => ok && toast('Zapisano paragon: ' + zl(sum(items, 'price'))));
+  openSheet(`<div class="stack" style="text-align:center;padding:30px 0"><div class="spin"></div><h2>Zapisuję paragon…</h2><p class="small muted">Nie zamykaj aplikacji.</p></div>`);
+  busy(true);
+  api('addExpenses', items, { date: s.date, store: s.store.trim(), who: s.who, receipt: s.receipt, saveId: s.saveId })
+    .then(d => {
+      D = d; lastLoad = Date.now(); closeSheet(); view = 'home'; render(); window.scrollTo(0, 0);
+      const other = s.date.slice(0, 7) !== curMonth();
+      toast('Zapisano ' + zl(sum(items, 'price')) + (other ? ' z datą ' + s.date.slice(8) + '.' + s.date.slice(5, 7) : '') + ' · saldo ' + zl(balance()));
+      scanState = null;
+    })
+    .catch(e => {
+      openSheet(sheetHead('Nie udało się zapisać') + `<div class="stack">
+        <div class="alert">${/load failed|failed to fetch|network/i.test(errMsg(e)) ? 'Przerwane połączenie. Paragon mógł się zapisać albo nie – ponowienie nie doda go drugi raz.' : esc(errMsg(e))}</div>
+        <button class="btn pri" style="height:56px" onclick="saveScan()">Zapisz ponownie</button>
+        <button class="btn" onclick="reviewSheet()">Wróć do listy produktów</button></div>`);
+    })
+    .finally(() => busy(false));
 }
+
+/* ================= Odświeżanie danych (zmiany drugiej osoby, powrót do aplikacji) ================= */
+let lastLoad = 0, refreshing = false;
+async function refreshData(force) {
+  if (refreshing || !D) return;
+  if (!force && (Date.now() - lastLoad < 15000)) return;
+  if (!document.getElementById('sheet').classList.contains('hidden')) return; // nie przeszkadzaj w formularzu
+  const a = document.activeElement; if (a && /INPUT|TEXTAREA|SELECT/.test(a.tagName)) return;
+  refreshing = true;
+  try { const d = await api('getData'); D = d; lastLoad = Date.now(); render(); if (force) toast('Odświeżono'); }
+  catch (e) { if (force) toast(errMsg(e)); }
+  finally { refreshing = false; }
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refreshData(); });
+window.addEventListener('pageshow', () => refreshData());
+setInterval(() => { if (document.visibilityState === 'visible') refreshData(); }, 60000);
 
 /* ================= Tryb demo (bez Google) ================= */
 const Mock = (function () {
@@ -1072,9 +1092,31 @@ const Mock = (function () {
   };
 })();
 
+/* ================= Automatyczna aktualizacja (GitHub Pages) =================
+   Przy starcie i po powrocie do aplikacji pobiera index.html z pominięciem pamięci podręcznej.
+   Jeśli na serwerze jest nowsza wersja, odświeża pamięć i przeładowuje aplikację. */
+const APP_VERSION = '2026-12-01c';
+let verChecked = 0;
+async function checkUpdate() {
+  if (IS_GAS || location.protocol === 'file:' || Date.now() - verChecked < 30000) return;
+  verChecked = Date.now();
+  try {
+    const url = location.pathname;
+    const txt = await (await fetch(url + '?v=' + Date.now(), { cache: 'no-store' })).text();
+    const m = txt.match(/APP_VERSION = '([^']+)'/);
+    if (m && m[1] !== APP_VERSION) {
+      await fetch(url, { cache: 'reload' }).catch(() => { });
+      if (!document.getElementById('sheet').classList.contains('hidden')) return; // nie przerywaj formularza
+      location.reload();
+    }
+  } catch (e) { }
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') checkUpdate(); });
+setTimeout(checkUpdate, 1500);
+
 /* ================= Start ================= */
 function boot() {
-  api('getData').then(d => { D = d; if (d.theme && d.theme !== theme) applyTheme(d.theme); render(); })
+  api('getData').then(d => { D = d; lastLoad = Date.now(); if (d.theme && d.theme !== theme) applyTheme(d.theme); render(); })
     .catch(e => { if (IS_API) setupScreen('Nie udało się połączyć: ' + errMsg(e)); else document.getElementById('app').innerHTML = `<div class="card"><h2>Nie udało się wczytać danych</h2><p class="muted">${esc(errMsg(e))}</p></div>`; });
 }
 if (IS_API && !CFG.user) setupScreen();
