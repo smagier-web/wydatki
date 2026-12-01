@@ -5,8 +5,8 @@
   "lang": "pl",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#EEEAFB",
-  "theme_color": "#EEEAFB",
+  "background_color": "#F4F4F6",
+  "theme_color": "#F4F4F6",
   "icons": [
     {
       "src": "icon-192.png",
